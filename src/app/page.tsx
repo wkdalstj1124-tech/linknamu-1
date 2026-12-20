@@ -1,11 +1,11 @@
 import LinkCard from "@/components/LinkCard";
 import Profile from "@/components/Profile";
 
-// 보여 주기용 더미 값입니다. 실제 내용으로 바꿔 주세요.
+// 링크 주소는 아직 더미 값입니다. 실제 주소로 바꿔 주세요.
 const profile = {
-  name: "홍길동",
-  bio: "안녕하세요, 링크나무에 오신 것을 환영합니다.",
-  imageSrc: "/profile.svg",
+  name: "Gi",
+  bio: "넥스트 레벨 수장",
+  imageSrc: "/profile.png",
 };
 
 const links = [
